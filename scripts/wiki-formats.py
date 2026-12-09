@@ -34,7 +34,6 @@ hasIconSet = {
 	"babylon_bgl",
 	"cc_cedict",
 	"csv",
-	"dicformids",
 	"dict_cc",
 	"dict_cc_split",
 	"dsl",
@@ -170,5 +169,4 @@ text = template.render(
 	readCheck=readCheck,
 	writeCheck=writeCheck,
 )
-with open("Formats.md", mode="w", encoding="utf-8") as _file:
-	_file.write(text)
+Path("Formats.md").write_text(text, encoding="utf-8")

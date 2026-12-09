@@ -59,14 +59,13 @@ Web interface
 | [DICT.org / Dictd server](./doc/p/dict_org.md) | 📁 | (📝.index) | ✅ | ✅ |
 | [DICT.org / dictfmt source](./doc/p/dict_org_source.md) | 📝 | (.dtxt) | ✅ | ✅ |
 | [dictunformat output file](./doc/p/dictunformat.md) | 📝 | (.dictunformat) | ✅ | |
-| [DictionaryForMIDs](./doc/p/dicformids.md) | 📁 | (📁.mids) | ✅ | ✅ |
 | [DIKT JSON](./doc/p/dikt_json.md) | 📝 | (.json) | | ✅ |
 | [EPUB-2 E-Book](./doc/p/epub2.md) | 📦 | .epub | ❌ | ✅ |
 | [FreeDict](./doc/p/freedict.md) | 📝 | .tei | ✅ | ❌ |
 | [Gettext Source](./doc/p/gettext_po.md) | 📝 | .po | ✅ | ✅ |
 | [HTML Directory (by file size)](./doc/p/html_dir.md) | 📁 | | ❌ | ✅ |
 | [JSON](./doc/p/json.md) | 📝 | .json | ✅ | ✅ |
-| [Kobo E-Reader Dictionary](./doc/p/kobo.md) | 📦 | .kobo.zip | ❌ | ✅ |
+| [Kobo E-Reader Dictionary](./doc/p/kobo.md) | 📦 | .kobo | ❌ | ✅ |
 | [Kobo E-Reader Dictfile](./doc/p/kobo_dictfile.md) | 📝 | .df | ✅ | ✅ |
 | [Lingoes Source](./doc/p/lingoes_ldf.md) | 📝 | .ldf | ✅ | ✅ |
 | [Mobipocket E-Book](./doc/p/mobi.md) | 🔢 | .mobi | ❌ | ✅ |
@@ -266,7 +265,6 @@ These output formats always require sorted entries:
 - [EPUB-2](./doc/p/epub2.md)
 - [EPWING](./doc/p/epwing.md)
 - [Yomichan](./doc/p/yomichan.md)
-- [DictionaryForMIDs](./doc/p/dicformids.md)
 
 [Mobipocket E-Book](./doc/p/mobi.md) is sorted by default, but you can disable sorting with
 `--no-sort` to allow direct mode.
@@ -321,7 +319,7 @@ The cache directory is located at:
 To add your own plugin without modifying the source code, or to use a plugin that has
 been removed from the repository, place it in this directory:
 
-- Linux or BSD: `~/.pyglossary/plugins/`
+- Linux or BSD: `~/.config/pyglossary/plugins/`
 - Mac: `~/Library/Preferences/PyGlossary/plugins/`
 - Windows: `C:\Users\USERNAME\AppData\Roaming\PyGlossary\plugins\`
 
